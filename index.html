@@ -1,0 +1,243 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's For Dinner</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar bg-white">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="#">
+        <div class="logo"><i class="bi bi-fork-knife"></i></div>
+        <div>
+          <h3 class="brand-title">What's For Dinner</h3>
+          <p class="brand-subtitle">Your daily meal inspiration</p>
+        </div>
+      </a>
+
+      <div class="nav-icons d-flex align-items-center gap-4">
+        <i class="bi bi-bookmark-fill"></i>
+        <i class="bi bi-clock-history"></i>
+        <i class="bi bi-gear-fill"></i>
+        <img src="https://i.pravatar.cc/100?img=12" alt="Profile">
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= MAIN SECTION ================= -->
+   <div class="container">
+  <section class="main-section" id="meals-section">
+    
+      <div class="recipe-card row g-0">
+
+        <!-- ================= LEFT SIDE ================= -->
+        <div class="col-lg-5 recipe-image">
+          <img src="https://images.unsplash.com/photo-1633504581786-316c8002b1b9?q=80&w=1000&auto=format&fit=crop" alt="Shrimp Scampi">
+
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <strong>4.8</strong>
+            <span>(356 reviews)</span>
+          </div>
+
+          <div class="recipe-stats">
+            <div class="stat-item">
+              <i class="bi bi-clock-fill orange"></i>
+              <p>Prep Time</p>
+              <h5>10 min</h5>
+            </div>
+            <div class="stat-item">
+              <i class="bi bi-fire red"></i>
+              <p>Cook Time</p>
+              <h5>15 min</h5>
+            </div>
+            <div class="stat-item">
+              <i class="bi bi-people-fill blue"></i>
+              <p>Servings</p>
+              <h5>2 people</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= RIGHT SIDE ================= -->
+        <div class="col-lg-7 recipe-content">
+
+          <div class="recipe-header">
+            <div class="d-flex gap-2 mb-2">
+              <span class="badge easy">Easy</span>
+              <span class="badge seafood">Seafood</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <h1>Shrimp Scampi</h1>
+                <p>Garlicky shrimp in white wine butter sauce</p>
+              </div>
+              <div class="recipe-actions d-flex gap-2">
+                <button type="button"><i class="bi bi-bookmark-fill"></i></button>
+                <button type="button"><i class="bi bi-share-fill"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= TABS ================= -->
+          <ul class="nav nav-tabs recipe-tabs" id="recipeTabs">
+            <li class="nav-item">
+              <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ingredients" type="button">
+                <i class="bi bi-list-check"></i> Ingredients
+              </button>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link " data-bs-toggle="tab" data-bs-target="#instructions" type="button">
+                <i class="bi bi-book-half"></i> Instructions
+              </button>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition" type="button">
+                <i class="bi bi-pie-chart-fill"></i> Nutrition
+              </button>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tips" type="button">
+                <i class="bi bi-lightbulb-fill"></i> Chef's Tips
+              </button>
+            </li>
+          </ul>
+
+          <!-- ================= TAB CONTENT ================= -->
+          <div class="tab-content">
+
+            <!-- INGREDIENTS -->
+            <div class="tab-pane fade" id="ingredients">
+              <div class="ingredients-box">
+                <div class="ingredient"><span>1</span><p>400g large shrimp, peeled</p></div>
+                <div class="ingredient"><span>2</span><p>300g linguine pasta</p></div>
+                <div class="ingredient"><span>3</span><p>6 cloves garlic, minced</p></div>
+                <div class="ingredient"><span>4</span><p>1/2 cup white wine</p></div>
+                <div class="ingredient"><span>5</span><p>4 tablespoons butter</p></div>
+                <div class="ingredient"><span>6</span><p>2 tablespoons olive oil</p></div>
+                <div class="ingredient"><span>7</span><p>Fresh parsley, chopped</p></div>
+                <div class="ingredient"><span>8</span><p>Lemon juice and zest</p></div>
+                <div class="ingredient"><span>9</span><p>Red pepper flakes</p></div>
+              </div>
+            </div>
+
+            <!-- INSTRUCTIONS -->
+            <div class="tab-pane fade show active" id="instructions">
+              <div class="instructions-box">
+                <div class="instruction-item">
+                  <span>1</span>
+                  <p>Cook linguine according to package directions. Reserve 1 cup pasta water.</p>
+                </div>
+                <div class="instruction-item">
+                  <span>2</span>
+                  <p>Heat olive oil and 2 tablespoons butter in a large pan. Add garlic and red pepper flakes, cook for 1 minute.</p>
+                </div>
+                <div class="instruction-item">
+                  <span>3</span>
+                  <p>Add shrimp, cook until pink on both sides, about 3-4 minutes. Remove and set aside.</p>
+                </div>
+                <div class="instruction-item">
+                  <span>4</span>
+                  <p>Add white wine to pan, simmer for 2 minutes. Add remaining butter and lemon juice.</p>
+                </div>
+                <div class="instruction-item">
+                  <span>5</span>
+                  <p>Return shrimp to pan, add cooked pasta and toss. Add pasta water if needed.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- NUTRITION -->
+            <div class="tab-pane fade" id="nutrition">
+              <div class="nutrition-box">
+                <div class="nutrition-item">
+                  <div class="nutrition-icon calories"><i class="bi bi-fire"></i></div>
+                  <p>Calories</p>
+                  <h5>520 kcal</h5>
+                </div>
+                <div class="nutrition-item">
+                  <div class="nutrition-icon protein"><i class="bi bi-activity"></i></div>
+                  <p>Protein</p>
+                  <h5>36g</h5>
+                </div>
+                <div class="nutrition-item">
+                  <div class="nutrition-icon carbs"><i class="bi bi-basket-fill"></i></div>
+                  <p>Carbohydrates</p>
+                  <h5>54g</h5>
+                </div>
+                <div class="nutrition-item">
+                  <div class="nutrition-icon fat"><i class="bi bi-droplet-fill"></i></div>
+                  <p>Fat</p>
+                  <h5>18g</h5>
+                </div>
+                <div class="nutrition-item">
+                  <div class="nutrition-icon fiber"><i class="bi bi-tree-fill"></i></div>
+                  <p>Fiber</p>
+                  <h5>3g</h5>
+                </div>
+                <div class="nutrition-item">
+                  <div class="nutrition-icon sodium"><i class="bi bi-box-fill"></i></div>
+                  <p>Sodium</p>
+                  <h5>620mg</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- CHEF'S TIPS -->
+            <div class="tab-pane fade" id="tips">
+              <div class="tips-box">
+                <div class="tip-item">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <p>Don't overcook shrimp - they cook very quickly</p>
+                </div>
+                <div class="tip-item">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <p>Use good quality white wine for best flavor</p>
+                </div>
+                <div class="tip-item">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <p>Toss pasta in sauce for maximum flavor absorption</p>
+                </div>
+                <div class="tip-item">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <p>Add extra lemon for bright, fresh taste</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- ================= BOTTOM BUTTON ================= -->
+          <div class="bottom-action"   >
+            <button class="try-btn" type="button" onclick="getRecipe()">
+              <i class="bi bi-arrow-repeat"></i> Try Another Recipe
+            </button>
+          </div>
+
+        </div>
+      </div>
+   
+  </section>
+  </div>
+  <script src="./js/main.js"></script>
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
